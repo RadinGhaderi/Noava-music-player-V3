@@ -10,14 +10,14 @@ previous = قبلی ,
 
 for Modules we have use a many useful madules like : 
 
-1- customtkinter ‬
-2- ctklistbox‬
-3- pillow ‬
-4- music tag‬
-5- pygame‬
-6- Speech Recognition ‬
-7- pyautogui‬
-8- pyaudio‬
+1- customtkinter ,‬
+2- ctklistbox‬ ,
+3- pillow ‬,
+4- music tag ,‬
+5- pygame‬ ,
+6- Speech Recognition ,
+7- pyautogui‬ ,
+8- pyaudio‬ ,
 
 to install them you could use thes order with CMD or stuff ... :
 ‬
