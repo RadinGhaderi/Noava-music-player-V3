@@ -21,11 +21,12 @@ for Modules we have use a many useful madules like :
 
 to install them you could use thes order with CMD or stuff ... :
 ‬
--‫pip install customtkinter‬
--‫pip install ctklistbox‬
--‫pip install pillow ‬
-‫  pip install music_tag-‬
-‫pip install pygame-‬
--pip install SpeechRecognition
--‫pip install pyautogui‬
--‫pip install pyaudio‬
+‬
+‫,pip install customtkinter ‬
+‫pip install ctklistbox‬,
+pip install pillow‬,
+‫pip install music_tag‬,
+‫pip install pygame‬,
+pip install SpeechRecognition‬,
+‫pip install pyautogui‬,
+‫pip install pyaudio‬,
